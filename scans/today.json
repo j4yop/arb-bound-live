@@ -1,16 +1,16 @@
 {
  "source": "tinyfish-live:https://www.mcxindia.com/market-data/bhavcopy",
- "date": "2026-11-26",
+ "date": "2026-11-27",
  "rows": 24,
  "rows_with_trades": 24,
- "reference_price_inr_per_g_fine": 12616.82,
+ "reference_price_inr_per_g_fine": 12874.92,
  "basis_observations": 36,
  "pairs": [
   {
    "pair": "GOLDGUINEA/GOLDM",
    "bound_bps": [
     9.8,
-    475.5
+    475.4
    ],
    "centre_bps": 242.6
   },
@@ -25,77 +25,77 @@
   {
    "pair": "GOLDPETAL/GOLDGUINEA",
    "bound_bps": [
-    21.9,
-    111.6
+    21.6,
+    110.8
    ],
-   "centre_bps": 66.7
+   "centre_bps": 66.2
   },
   {
    "pair": "GOLDPETAL/GOLDM",
    "bound_bps": [
-    23.7,
-    517.1
+    23.4,
+    516.1
    ],
-   "centre_bps": 270.4
+   "centre_bps": 269.8
   },
   {
    "pair": "GOLDPETAL/GOLDTEN",
    "bound_bps": [
-    22.3,
-    112.8
+    22.0,
+    111.9
    ],
-   "centre_bps": 67.5
+   "centre_bps": 67.0
   },
   {
    "pair": "GOLDTEN/GOLDM",
    "bound_bps": [
     9.4,
-    474.3
+    474.2
    ],
-   "centre_bps": 241.9
+   "centre_bps": 241.8
   }
  ],
  "verdict_summary": {
   "pairs_tested": 6,
-  "pairs_cleared": 0
+  "pairs_cleared": 2
  },
  "verdicts": [
   {
    "pair": "GOLDGUINEA/GOLDM",
    "observations": 6,
-   "median_basis_bps": 47.3,
+   "median_basis_bps": 32.6,
    "bound_low_bps": 9.8,
-   "bound_high_bps": 475.5,
+   "bound_high_bps": 475.4,
    "bound_centre_bps": 242.6,
    "fabrication_bps": 3.6,
    "purity_wedge_bps": 200.0,
    "friction_bps": 39.0,
    "days_above_bound": 0,
-   "days_below_bound": 0,
+   "days_below_bound": 1,
    "cleared": false
   },
   {
    "pair": "GOLDGUINEA/GOLDTEN",
    "observations": 6,
-   "median_basis_bps": 45.3,
+   "median_basis_bps": 40.0,
    "bound_low_bps": 8.4,
    "bound_high_bps": 71.2,
    "bound_centre_bps": 39.8,
    "fabrication_bps": 0.8,
    "purity_wedge_bps": 0.0,
    "friction_bps": 39.0,
-   "days_above_bound": 0,
-   "days_below_bound": 0,
-   "cleared": false
+   "days_above_bound": 1,
+   "days_below_bound": 1,
+   "cleared": true
   },
   {
    "pair": "GOLDPETAL/GOLDGUINEA",
    "observations": 6,
-   "median_basis_bps": -4.7,
-   "bound_low_bps": 21.9,
-   "bound_high_bps": 111.6,
-   "bound_centre_bps": 66.7,
-   "fabrication_bps": 27.7,
+   "median_basis_bps": -2.7,
+   "bound_low_bps": 21.6,
+   "bound_high_bps": 110.8,
+   "bound_centre_bps": 66.2,
+   "fabrication_bps": 27.2,
    "purity_wedge_bps": 0.0,
    "friction_bps": 39.0,
    "days_above_bound": 0,
@@ -105,11 +105,11 @@
   {
    "pair": "GOLDPETAL/GOLDM",
    "observations": 6,
-   "median_basis_bps": -49.9,
-   "bound_low_bps": 23.7,
-   "bound_high_bps": 517.1,
-   "bound_centre_bps": 270.4,
-   "fabrication_bps": 31.4,
+   "median_basis_bps": -48.5,
+   "bound_low_bps": 23.4,
+   "bound_high_bps": 516.1,
+   "bound_centre_bps": 269.8,
+   "fabrication_bps": 30.8,
    "purity_wedge_bps": 200.0,
    "friction_bps": 39.0,
    "days_above_bound": 0,
@@ -119,31 +119,31 @@
   {
    "pair": "GOLDPETAL/GOLDTEN",
    "observations": 6,
-   "median_basis_bps": 51.5,
-   "bound_low_bps": 22.3,
-   "bound_high_bps": 112.8,
-   "bound_centre_bps": 67.5,
-   "fabrication_bps": 28.5,
+   "median_basis_bps": 56.0,
+   "bound_low_bps": 22.0,
+   "bound_high_bps": 111.9,
+   "bound_centre_bps": 67.0,
+   "fabrication_bps": 28.0,
    "purity_wedge_bps": 0.0,
    "friction_bps": 39.0,
-   "days_above_bound": 0,
-   "days_below_bound": 1,
-   "cleared": false
+   "days_above_bound": 1,
+   "days_below_bound": 0,
+   "cleared": true
   },
   {
    "pair": "GOLDTEN/GOLDM",
    "observations": 6,
-   "median_basis_bps": 1.0,
+   "median_basis_bps": 1.4,
    "bound_low_bps": 9.4,
-   "bound_high_bps": 474.3,
-   "bound_centre_bps": 241.9,
-   "fabrication_bps": 2.9,
+   "bound_high_bps": 474.2,
+   "bound_centre_bps": 241.8,
+   "fabrication_bps": 2.8,
    "purity_wedge_bps": 200.0,
    "friction_bps": 39.0,
    "days_above_bound": 0,
-   "days_below_bound": 6,
+   "days_below_bound": 4,
    "cleared": false
   }
  ],
- "summary_line": "2026-11-26: 6 pairs tested, 0 cleared the bound"
+ "summary_line": "2026-11-27: 6 pairs tested, 2 cleared the bound"
 }
