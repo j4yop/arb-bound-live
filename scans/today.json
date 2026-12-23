@@ -1,16 +1,16 @@
 {
  "source": "tinyfish-live:https://www.mcxindia.com/market-data/bhavcopy",
- "date": "2026-12-21",
+ "date": "2026-12-22",
  "rows": 24,
  "rows_with_trades": 24,
- "reference_price_inr_per_g_fine": 12701.91,
+ "reference_price_inr_per_g_fine": 12628.9,
  "basis_observations": 36,
  "pairs": [
   {
    "pair": "GOLDGUINEA/GOLDM",
    "bound_bps": [
     9.8,
-    475.4
+    475.5
    ],
    "centre_bps": 242.6
   },
@@ -25,26 +25,26 @@
   {
    "pair": "GOLDPETAL/GOLDGUINEA",
    "bound_bps": [
-    21.8,
-    111.3
+    21.9,
+    111.6
    ],
-   "centre_bps": 66.6
+   "centre_bps": 66.7
   },
   {
    "pair": "GOLDPETAL/GOLDM",
    "bound_bps": [
-    23.6,
-    516.8
+    23.7,
+    517.0
    ],
-   "centre_bps": 270.2
+   "centre_bps": 270.4
   },
   {
    "pair": "GOLDPETAL/GOLDTEN",
    "bound_bps": [
-    22.2,
-    112.5
+    22.3,
+    112.8
    ],
-   "centre_bps": 67.3
+   "centre_bps": 67.5
   },
   {
    "pair": "GOLDTEN/GOLDM",
@@ -52,7 +52,7 @@
     9.4,
     474.3
    ],
-   "centre_bps": 241.8
+   "centre_bps": 241.9
   }
  ],
  "verdict_summary": {
@@ -63,9 +63,9 @@
   {
    "pair": "GOLDGUINEA/GOLDM",
    "observations": 6,
-   "median_basis_bps": 73.5,
+   "median_basis_bps": 73.2,
    "bound_low_bps": 9.8,
-   "bound_high_bps": 475.4,
+   "bound_high_bps": 475.5,
    "bound_centre_bps": 242.6,
    "fabrication_bps": 3.6,
    "purity_wedge_bps": 200.0,
@@ -77,7 +77,7 @@
   {
    "pair": "GOLDGUINEA/GOLDTEN",
    "observations": 6,
-   "median_basis_bps": 68.4,
+   "median_basis_bps": 72.6,
    "bound_low_bps": 8.4,
    "bound_high_bps": 71.2,
    "bound_centre_bps": 39.8,
@@ -91,11 +91,11 @@
   {
    "pair": "GOLDPETAL/GOLDGUINEA",
    "observations": 6,
-   "median_basis_bps": -0.1,
-   "bound_low_bps": 21.8,
-   "bound_high_bps": 111.3,
-   "bound_centre_bps": 66.6,
-   "fabrication_bps": 27.6,
+   "median_basis_bps": 1.0,
+   "bound_low_bps": 21.9,
+   "bound_high_bps": 111.6,
+   "bound_centre_bps": 66.7,
+   "fabrication_bps": 27.7,
    "purity_wedge_bps": 0.0,
    "friction_bps": 39.0,
    "days_above_bound": 0,
@@ -105,11 +105,11 @@
   {
    "pair": "GOLDPETAL/GOLDM",
    "observations": 6,
-   "median_basis_bps": -73.5,
-   "bound_low_bps": 23.6,
-   "bound_high_bps": 516.8,
-   "bound_centre_bps": 270.2,
-   "fabrication_bps": 31.2,
+   "median_basis_bps": -71.5,
+   "bound_low_bps": 23.7,
+   "bound_high_bps": 517.0,
+   "bound_centre_bps": 270.4,
+   "fabrication_bps": 31.4,
    "purity_wedge_bps": 200.0,
    "friction_bps": 39.0,
    "days_above_bound": 0,
@@ -119,11 +119,11 @@
   {
    "pair": "GOLDPETAL/GOLDTEN",
    "observations": 6,
-   "median_basis_bps": 68.4,
-   "bound_low_bps": 22.2,
-   "bound_high_bps": 112.5,
-   "bound_centre_bps": 67.3,
-   "fabrication_bps": 28.3,
+   "median_basis_bps": 70.9,
+   "bound_low_bps": 22.3,
+   "bound_high_bps": 112.8,
+   "bound_centre_bps": 67.5,
+   "fabrication_bps": 28.5,
    "purity_wedge_bps": 0.0,
    "friction_bps": 39.0,
    "days_above_bound": 0,
@@ -133,11 +133,11 @@
   {
    "pair": "GOLDTEN/GOLDM",
    "observations": 6,
-   "median_basis_bps": -5.4,
+   "median_basis_bps": -0.1,
    "bound_low_bps": 9.4,
    "bound_high_bps": 474.3,
-   "bound_centre_bps": 241.8,
-   "fabrication_bps": 2.8,
+   "bound_centre_bps": 241.9,
+   "fabrication_bps": 2.9,
    "purity_wedge_bps": 200.0,
    "friction_bps": 39.0,
    "days_above_bound": 0,
@@ -145,5 +145,5 @@
    "cleared": false
   }
  ],
- "summary_line": "2026-12-21: 6 pairs tested, 1 cleared the bound"
+ "summary_line": "2026-12-22: 6 pairs tested, 1 cleared the bound"
 }
